@@ -1,0 +1,345 @@
+{
+  "meta": {
+    "tagline": "Your one-stop centre for government, business & document services in the UAE",
+    "homeTitle": "Typing Centre, PRO & Business Setup Services in {city}",
+    "homeDescription": "{name} is a one-stop typing centre in {city} for PRO services, business setup, visa services, document attestation, translation, VAT and more. Call or WhatsApp us today.",
+    "servicesTitle": "Business, Visa & Document Services in {city}",
+    "servicesDescription": "Explore all our services in {city}: business setup, PRO services, visa & immigration, typing, translation, attestation, tax, accounting, court and insurance services.",
+    "serviceTitle": "{keyword} in {city} | {service}",
+    "aboutTitle": "About Us | Trusted Typing Centre in {city}",
+    "aboutDescription": "Learn about {name}, an experienced business services and typing centre in {city} helping individuals and companies with government transactions.",
+    "contactTitle": "Contact Us | Typing Centre in {city}",
+    "contactDescription": "Call, WhatsApp or visit {name} in {city}. Get help with visas, PRO services, business setup, attestation and translation.",
+    "quoteTitle": "Get a Free Quote | Business Services in {city}",
+    "quoteDescription": "Request a free quote for business setup, PRO, visa, typing, translation, attestation or tax services in {city}. We reply quickly.",
+    "privacyTitle": "Privacy Policy",
+    "privacyDescription": "How {name} collects, uses and protects your personal information.",
+    "termsTitle": "Terms of Service",
+    "termsDescription": "Terms and conditions for using the {name} website and services.",
+    "notFoundTitle": "Page not found"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact",
+    "quote": "Get a Quote",
+    "menu": "Open menu",
+    "mainNav": "Main navigation",
+    "switchLanguage": "العربية",
+    "switchLanguageLabel": "Switch to Arabic",
+    "skipToContent": "Skip to content",
+    "logoAlt": "{name} home",
+    "logoSub": "Business Services"
+  },
+  "cta": {
+    "callNow": "Call Now",
+    "whatsapp": "WhatsApp Us",
+    "getQuote": "Get a Free Quote",
+    "whatsappMessage": "Hello, I need help with…",
+    "whatsappServiceMessage": "Hello, I need help with {service}.",
+    "enquireNow": "Enquire Now",
+    "viewAllServices": "View all services",
+    "learnMore": "Learn more",
+    "directions": "Get directions",
+    "chatOnWhatsapp": "Chat with us on WhatsApp"
+  },
+  "home": {
+    "hero": {
+      "badge": "Trusted typing & business services centre in {city}",
+      "title": "Government, business & document services, all under one roof",
+      "subtitle": "From trade licences and visas to typing, translation and attestation, our experienced team handles the paperwork so you don't have to.",
+      "trust1": "Experienced PRO team",
+      "trust2": "Arabic & English support",
+      "trust3": "Walk-in or WhatsApp",
+      "imageAlt": "Our team assisting a customer at the service centre",
+      "visual": {
+        "title": "Application status",
+        "updated": "Updated just now",
+        "trade": "Trade licence",
+        "visa": "Residence visa",
+        "eid": "Emirates ID",
+        "approved": "Approved",
+        "processing": "In progress",
+        "submitted": "Submitted",
+        "stamp": "Attested",
+        "docs": "Documents received",
+        "docsSub": "via WhatsApp",
+        "alt": "Illustration: Dubai skyline with application status cards for trade licence, visa and Emirates ID"
+      }
+    },
+    "services": {
+      "title": "Our services",
+      "subtitle": "Everything you need for government, business and document transactions in the UAE."
+    },
+    "why": {
+      "title": "Why choose us",
+      "subtitle": "We make government transactions simple, clear and stress-free.",
+      "fastTitle": "Fast processing",
+      "fastDesc": "We check your documents before submission to avoid rejections and unnecessary delays.",
+      "teamTitle": "Experienced PRO team",
+      "teamDesc": "Our team knows UAE procedures and deals with government departments every day.",
+      "roofTitle": "All services under one roof",
+      "roofDesc": "Business setup, visas, typing, translation, attestation and tax: one place, one point of contact.",
+      "transparentTitle": "Transparent process",
+      "transparentDesc": "Clear requirements, clear quotations and regular updates until your work is done."
+    },
+    "how": {
+      "title": "How it works",
+      "subtitle": "Getting started takes just a few minutes.",
+      "step1Title": "Contact us",
+      "step1Desc": "Call, WhatsApp or visit our office and tell us what you need.",
+      "step2Title": "Share your documents",
+      "step2Desc": "We tell you exactly which documents are required and check them for you.",
+      "step3Title": "We handle the process",
+      "step3Desc": "Our team types, submits and follows up with the relevant authorities.",
+      "step4Title": "Get it done",
+      "step4Desc": "You receive your approval, document or licence, with updates along the way."
+    },
+    "testimonials": {
+      "title": "What our customers say",
+      "subtitle": "Feedback from individuals and businesses we have helped.",
+      "placeholderNote": "Sample testimonials: replace with real customer reviews before going live.",
+      "items": [
+        {
+          "quote": "They handled my family visa from start to finish and kept me updated on WhatsApp the whole time.",
+          "name": "Customer name",
+          "role": "Family visa customer"
+        },
+        {
+          "quote": "Set up my trade licence quickly and explained every step clearly. Highly recommended.",
+          "name": "Customer name",
+          "role": "Small business owner"
+        },
+        {
+          "quote": "Fast, accurate typing and friendly staff. I use them for all my company PRO work.",
+          "name": "Customer name",
+          "role": "Company HR manager"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Do I need to visit your office?",
+          "a": "Not always. Many services can be started by sending your documents on WhatsApp. Some steps, like biometrics or signing, may need you in person, and we'll tell you in advance."
+        },
+        {
+          "q": "How much do your services cost?",
+          "a": "Fees depend on the service and include government charges that change from time to time. Contact us for current fees and a clear quotation before we start."
+        },
+        {
+          "q": "Do you serve both individuals and companies?",
+          "a": "Yes. We help individuals with visas, typing and documents, and companies with business setup, PRO work, tax and accounting."
+        },
+        {
+          "q": "Which languages do you speak?",
+          "a": "Our team assists customers in Arabic and English."
+        },
+        {
+          "q": "What are your working hours?",
+          "a": "{hours}"
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Ready to get started?",
+      "subtitle": "Talk to our team today. We'll tell you exactly what you need, with no obligation."
+    },
+    "map": {
+      "title": "Visit our office",
+      "subtitle": "Walk in during working hours. No appointment needed."
+    }
+  },
+  "servicesPage": {
+    "title": "Our services in {city}",
+    "subtitle": "Browse our full range of government, business and document services. Can't find what you need? Just ask us.",
+    "searchLabel": "Search services",
+    "searchPlaceholder": "Search e.g. visa, VAT, attestation…",
+    "noResults": "No services match your search. Contact us and we'll help anyway.",
+    "resultsCount": "{count, plural, one {# service} other {# services}}"
+  },
+  "service": {
+    "breadcrumbHome": "Home",
+    "breadcrumbServices": "Services",
+    "overview": "Overview",
+    "whatWeOffer": "What we offer",
+    "documents": "Required documents",
+    "documentsNote": "Requirements can vary by case and may change. We'll confirm the exact list when you contact us.",
+    "process": "Our process",
+    "faqs": "Frequently asked questions",
+    "enquiryTitle": "Enquire about {service}",
+    "enquirySubtitle": "Fill in the form and our team will contact you shortly.",
+    "related": "Related services",
+    "feesTitle": "Fees",
+    "feesNote": "Government fees change from time to time. Contact us for current fees and a clear quotation.",
+    "stepLabel": "Step {number}",
+    "heroTitle": "{service} in {city}"
+  },
+  "about": {
+    "title": "About {name}",
+    "subtitle": "A trusted business services and typing centre in {city}.",
+    "storyTitle": "Who we are",
+    "story1": "{name} is a one-stop business services centre in {city}. We help individuals, families and companies complete government, business and document transactions quickly and correctly.",
+    "story2": "Our team brings hands-on experience with UAE procedures, from company formation and PRO work to visas, typing, translation and attestation. We explain every requirement clearly so you know exactly what to expect.",
+    "missionTitle": "Our mission",
+    "mission": "To make government and business procedures simple, transparent and stress-free for everyone we serve.",
+    "valuesTitle": "Our values",
+    "value1Title": "Accuracy",
+    "value1Desc": "We double-check every application to avoid rejections and delays.",
+    "value2Title": "Transparency",
+    "value2Desc": "Clear requirements and quotations, with no surprises.",
+    "value3Title": "Customer care",
+    "value3Desc": "Friendly support in Arabic and English, in person or on WhatsApp.",
+    "imageAlt": "Our office and customer service area"
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "Call, WhatsApp, email or visit us. We're happy to help.",
+    "formTitle": "Send us a message",
+    "formSubtitle": "We usually reply within working hours.",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Working hours",
+    "mapTitle": "Map showing our office location"
+  },
+  "form": {
+    "name": "Full name",
+    "namePlaceholder": "Your name",
+    "phone": "Phone / WhatsApp",
+    "phonePlaceholder": "+971 5X XXX XXXX",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "emailOptional": "(optional)",
+    "service": "Service",
+    "selectService": "Select a service",
+    "otherService": "Other / not sure",
+    "message": "Message",
+    "messagePlaceholder": "Tell us briefly what you need…",
+    "submit": "Send enquiry",
+    "sending": "Sending…",
+    "successTitle": "Thank you!",
+    "successBody": "Your enquiry has been received. Our team will contact you shortly.",
+    "errorTitle": "Something went wrong",
+    "errorBody": "We couldn't send your message. Please try again, or call / WhatsApp us directly.",
+    "rateLimited": "Too many requests. Please wait a minute and try again.",
+    "sendAnother": "Send another message",
+    "privacyNote": "By submitting, you agree to our privacy policy. We never share your details.",
+    "honeypot": "Leave this field empty",
+    "errors": {
+      "nameRequired": "Please enter your name",
+      "phoneInvalid": "Please enter a valid phone number",
+      "emailInvalid": "Please enter a valid email address",
+      "serviceRequired": "Please select a service",
+      "messageShort": "Please add a few more details (at least 10 characters)"
+    }
+  },
+  "quote": {
+    "title": "Get a free quote",
+    "subtitle": "Answer three quick questions and we'll get back to you with the requirements and a clear quotation.",
+    "stepOf": "Step {current} of {total}",
+    "stepService": "Service",
+    "stepDetails": "Details",
+    "stepContact": "Contact",
+    "chooseService": "Which service do you need?",
+    "detailsTitle": "Tell us a bit more",
+    "customerType": "I am",
+    "individual": "An individual",
+    "company": "A company",
+    "urgency": "When do you need it?",
+    "urgencyAsap": "As soon as possible",
+    "urgencyWeek": "Within a week",
+    "urgencyFlexible": "I'm flexible",
+    "detailsPlaceholder": "Any details that help us, e.g. visa type, number of people, activity…",
+    "contactTitle": "How can we reach you?",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Request quote"
+  },
+  "footer": {
+    "about": "Your one-stop centre for government, business and document services in {city}.",
+    "quickLinks": "Quick links",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "© {year} {name}. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "disclaimer": "We are a private business services centre and are not a government entity. Government fees are charged as per official rates."
+  },
+  "mobileBar": {
+    "label": "Quick contact",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "quote": "Get Quote"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "Sorry, the page you're looking for doesn't exist or has moved.",
+    "home": "Back to home",
+    "services": "Browse services"
+  },
+  "legal": {
+    "lastUpdated": "Last updated: {date}",
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": [
+        {
+          "heading": "Information we collect",
+          "body": "When you contact us or request a quote, we collect the details you provide, such as your name, phone number, email address, the service you need and your message. We may also collect basic, anonymous usage data through analytics tools."
+        },
+        {
+          "heading": "How we use your information",
+          "body": "We use your information only to respond to your enquiry, provide the services you request, and improve our website. We do not sell your personal information."
+        },
+        {
+          "heading": "Documents you share",
+          "body": "Documents you share with us are used only to process your requested transaction and are handled confidentially by our team."
+        },
+        {
+          "heading": "Cookies & analytics",
+          "body": "Our website may use cookies and analytics tools (such as Google Analytics and Meta Pixel) to understand how visitors use the site. You can disable cookies in your browser settings."
+        },
+        {
+          "heading": "Your rights",
+          "body": "You may request access to, correction of, or deletion of your personal information at any time by contacting us."
+        },
+        {
+          "heading": "Contact",
+          "body": "For privacy questions, contact us at {email} or {phone}."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "sections": [
+        {
+          "heading": "About our services",
+          "body": "{name} is a private business services and typing centre. We assist with preparing and submitting applications to government entities but are not a government entity ourselves. Final decisions rest with the relevant authorities."
+        },
+        {
+          "heading": "Fees",
+          "body": "Our service charges are confirmed before work begins. Government fees are charged as per the official rates at the time of submission and may change without notice."
+        },
+        {
+          "heading": "Customer responsibilities",
+          "body": "You are responsible for providing accurate and genuine information and documents. We are not liable for delays or rejections caused by incorrect or incomplete information."
+        },
+        {
+          "heading": "Processing times",
+          "body": "Processing times depend on government authorities and are outside our control. Any timelines we share are estimates only."
+        },
+        {
+          "heading": "Legal advice",
+          "body": "Our court and document services are limited to document preparation, typing and translation. We do not provide legal advice or representation."
+        },
+        {
+          "heading": "Changes",
+          "body": "We may update these terms from time to time. Continued use of our website or services means you accept the updated terms."
+        }
+      ]
+    }
+  }
+}
