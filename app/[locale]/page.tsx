@@ -8,7 +8,6 @@ import { HomeHero } from "@/components/sections/home-hero";
 import { ServicesGrid } from "@/components/sections/services-grid";
 import { WhyChooseUs } from "@/components/sections/why-choose-us";
 import { HowItWorks } from "@/components/sections/how-it-works";
-import { Testimonials } from "@/components/sections/testimonials";
 import { FaqSection } from "@/components/sections/faq-section";
 import { CtaSection } from "@/components/sections/cta-section";
 import { MapSection } from "@/components/sections/map-embed";
@@ -46,7 +45,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <ServicesGrid />
       <WhyChooseUs />
       <HowItWorks />
-      <Testimonials />
+      {/* Testimonials are hidden until real customer reviews are added (messages/*.json, home.testimonials). */}
       <FaqSection title={t("faq.title")} items={faqs} />
       <CtaSection
         title={t("finalCta.title")}
