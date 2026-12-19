@@ -14,7 +14,10 @@ export function FaqList({ items }: { items: { q: string; a: string }[] }) {
           <AccordionTrigger className="py-4 text-start text-base font-semibold">
             {item.q}
           </AccordionTrigger>
-          <AccordionContent className="text-base text-muted-foreground">{item.a}</AccordionContent>
+          {/* forceMount keeps every answer in the page HTML (hidden until opened), so Google and AI search can read it. */}
+          <AccordionContent forceMount className="text-base text-muted-foreground">
+            {item.a}
+          </AccordionContent>
         </AccordionItem>
       ))}
     </Accordion>

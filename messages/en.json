@@ -36,7 +36,7 @@
     "callNow": "Call Now",
     "whatsapp": "WhatsApp Us",
     "getQuote": "Get a Free Quote",
-    "whatsappMessage": "Hello, I need help with…",
+    "whatsappMessage": "Hello Efficient Mega, I found you on your website and I need help with a service.",
     "whatsappServiceMessage": "Hello, I need help with {service}.",
     "enquireNow": "Enquire Now",
     "viewAllServices": "View all services",
@@ -54,18 +54,18 @@
       "trust3": "Walk-in or WhatsApp",
       "imageAlt": "Our team assisting a customer at the service centre",
       "visual": {
-        "title": "Application status",
-        "updated": "Updated just now",
-        "trade": "Trade licence",
-        "visa": "Residence visa",
-        "eid": "Emirates ID",
-        "approved": "Approved",
-        "processing": "In progress",
-        "submitted": "Submitted",
+        "title": "How we handle your application",
+        "updated": "Step by step, with updates on WhatsApp",
+        "trade": "Documents checked",
+        "visa": "Application typed",
+        "eid": "Submitted and followed up",
+        "approved": "Step 1",
+        "processing": "Step 2",
+        "submitted": "Step 3",
         "stamp": "Attested",
         "docs": "Documents received",
         "docsSub": "via WhatsApp",
-        "alt": "Illustration: Dubai skyline with application status cards for trade licence, visa and Emirates ID"
+        "alt": "Illustration: Dubai skyline with the three steps we follow for every application"
       }
     },
     "services": {
