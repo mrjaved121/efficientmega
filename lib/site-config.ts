@@ -3,6 +3,16 @@
  * Edit the values below to update business details across the entire site.
  * Values marked PLACEHOLDER should be confirmed before going live.
  */
+const PRODUCTION_URL = "https://www.efficientmega.ae";
+
+// NEXT_PUBLIC_SITE_URL can still point somewhere else (e.g. a preview). The bare
+// efficientmega.ae is mapped to www so Google never sees a canonical that redirects.
+function resolveSiteUrl(): string {
+  const fromEnv = (process.env.NEXT_PUBLIC_SITE_URL || "").trim().replace(/\/+$/, "");
+  if (!fromEnv || /^https?:\/\/efficientmega\.ae$/i.test(fromEnv)) return PRODUCTION_URL;
+  return fromEnv;
+}
+
 export const siteConfig = {
   // PLACEHOLDER: confirm business name (English + Arabic)
   name: {
@@ -67,8 +77,9 @@ export const siteConfig = {
     ar: "السبت – الخميس: 8:00 صباحاً – 10:00 مساءً · الجمعة: مغلق",
   },
 
-  // Production domain (no trailing slash) — PLACEHOLDER, override with NEXT_PUBLIC_SITE_URL
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://efficientmega.ae",
+  // Production domain (no trailing slash). The live site answers on www (the bare domain
+  // redirects there), so canonical URLs, the sitemap and robots.txt must use www too.
+  url: resolveSiteUrl(),
 
   // Optional social profiles (used in LocalBusiness schema `sameAs`)
   social: [] as string[],

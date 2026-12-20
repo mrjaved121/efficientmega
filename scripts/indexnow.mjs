@@ -7,7 +7,7 @@ import fs from "fs";
 import { execFileSync } from "child_process";
 
 const KEY = fs.readFileSync(new URL("./indexnow-key.txt", import.meta.url), "utf8").trim();
-const START = (process.env.SITE_URL || "https://efficientmega.ae").replace(/\/$/, "");
+const START = (process.env.SITE_URL || "https://www.efficientmega.ae").replace(/\/$/, "");
 const curl = (args) => execFileSync("curl", ["-sL", "-m", "30", "-A", "Mozilla/5.0 (IndexNow submitter)", ...args], { encoding: "utf8" });
 
 // Resolve the real site origin after redirects.
