@@ -33,7 +33,7 @@ Copy `.env.example` to `.env.local`:
 
 | Variable                    | Required | Description                                                                             |
 | --------------------------- | -------- | --------------------------------------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL`      | yes      | Production URL, e.g. `https://efficientmega.ae` (canonical URLs, sitemap, OG, hreflang) |
+| `NEXT_PUBLIC_SITE_URL`      | yes      | Production URL, e.g. `https://www.efficientmega.ae` (canonical URLs, sitemap, OG, hreflang) |
 | `RESEND_API_KEY`            | yes\*    | API key from [resend.com](https://resend.com) — needed for the contact & quote forms    |
 | `CONTACT_TO_EMAIL`          | yes      | Inbox that receives enquiries                                                           |
 | `CONTACT_FROM_EMAIL`        | yes      | Verified sender in Resend, e.g. `Website <noreply@efficientmega.ae>`                    |
